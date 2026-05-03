@@ -1,0 +1,181 @@
+// === 全局样式 ===
+@use './variables.scss' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: $font-family;
+  font-size: $font-size-base;
+  color: $text-primary;
+  background: $bg-page;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+// iPhone X+ 安全区域适配
+body {
+  padding-bottom: $safe-bottom;
+}
+
+// 过渡动画
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.fade-enter-from {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.fade-leave-to {
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide-up-enter-from {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.slide-up-leave-to {
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+// 通用按钮样式
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: $border-radius;
+  font-family: $font-family;
+  font-size: $font-size-base;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  -webkit-user-select: none;
+
+  &:active {
+    transform: scale(0.96);
+  }
+
+  &--primary {
+    background: linear-gradient(135deg, $color-primary, $color-primary-light);
+    color: #fff;
+    box-shadow: $shadow-button;
+    padding: $spacing-sm $spacing-xl;
+  }
+
+  &--secondary {
+    background: $bg-card;
+    color: $color-primary;
+    border: 2px solid $color-primary;
+    padding: $spacing-sm $spacing-xl;
+  }
+
+  &--ghost {
+    background: transparent;
+    color: $text-secondary;
+    padding: $spacing-xs $spacing-sm;
+  }
+
+  &--block {
+    display: flex;
+    width: 100%;
+  }
+
+  &--lg {
+    padding: $spacing-md $spacing-xl;
+    font-size: $font-size-lg;
+    border-radius: $border-radius-lg;
+  }
+}
+
+// 通用卡片样式
+.card {
+  background: $bg-card;
+  border-radius: $border-radius;
+  box-shadow: $shadow-card;
+  padding: $spacing-md;
+}
+
+// 标签样式
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: $font-size-sm;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+
+  &--default {
+    background: $bg-input;
+    color: $text-secondary;
+  }
+
+  &--active {
+    background: rgba($color-primary, 0.1);
+    color: $color-primary;
+    font-weight: 600;
+  }
+}
+
+// 输入框
+.input {
+  width: 100%;
+  border: 2px solid $border-color;
+  border-radius: $border-radius;
+  padding: $spacing-sm $spacing-md;
+  font-family: $font-family;
+  font-size: $font-size-base;
+  color: $text-primary;
+  background: $bg-card;
+  outline: none;
+  transition: border-color 0.2s;
+
+  &:focus {
+    border-color: $color-primary;
+  }
+
+  &::placeholder {
+    color: $text-hint;
+  }
+}
+
+// 页面容器
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: $spacing-md;
+  padding-top: $spacing-lg;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+// 滚动条隐藏
+::-webkit-scrollbar {
+  display: none;
+}

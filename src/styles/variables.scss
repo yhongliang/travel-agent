@@ -1,0 +1,49 @@
+// === 旅游规划助手 - 全局样式变量 ===
+
+// 主色调
+$color-primary: #FF6B35;
+$color-primary-light: #FF8C5A;
+$color-primary-dark: #E55A2B;
+$color-secondary: #4ECDC4;
+$color-secondary-light: #6EDCD6;
+$color-accent: #FFE66D;
+
+// 背景色
+$bg-page: #FFF8F0;
+$bg-card: #FFFFFF;
+$bg-input: #F5F5F5;
+
+// 文字色
+$text-primary: #2D3436;
+$text-secondary: #636E72;
+$text-hint: #B2BEC3;
+
+// 边框
+$border-color: #F0EDEB;
+$border-radius: 16px;
+$border-radius-sm: 10px;
+$border-radius-lg: 24px;
+
+// 阴影
+$shadow-card: 0 2px 16px rgba(0, 0, 0, 0.06);
+$shadow-card-hover: 0 4px 24px rgba(0, 0, 0, 0.12);
+$shadow-button: 0 4px 12px rgba($color-primary, 0.3);
+
+// 字体 (1rem = 16px 标准, 可通过 html font-size 整体缩放)
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+$font-size-xs: 0.75rem;    // 12px
+$font-size-sm: 0.875rem;   // 14px
+$font-size-base: 1rem;     // 16px
+$font-size-lg: 1.125rem;   // 18px
+$font-size-xl: 1.25rem;    // 20px
+$font-size-xxl: 1.5rem;    // 24px
+
+// 间距
+$spacing-xs: 8px;
+$spacing-sm: 16px;
+$spacing-md: 24px;
+$spacing-lg: 32px;
+$spacing-xl: 48px;
+
+// 安全区域
+$safe-bottom: env(safe-area-inset-bottom, 20px);
